@@ -1,0 +1,31 @@
+doc_id,category,question,answer
+KB-001,acceso,¿Cómo recupero mi contraseña?,"En la pantalla de acceso, selecciona Olvidé mi contraseña. Recibirás un enlace por correo válido durante 30 minutos."
+KB-002,acceso,¿Cómo cambio mi correo electrónico?,"En Mi cuenta, abre Perfil, actualiza el correo y confirma el cambio mediante el enlace enviado."
+KB-003,devoluciones,¿Cuántos días tengo para devolver un producto?,Puedes solicitar una devolución dentro de los primeros 15 días después de recibir el producto.
+KB-004,pagos,¿Qué hago si recibí un cobro duplicado?,Contacta a soporte con el identificador de pedido y los comprobantes. Finanzas revisa el caso en 3 días hábiles.
+KB-005,envios,¿Cómo rastreo mi pedido?,Consulta el número de seguimiento en Mis pedidos y usa el enlace de la empresa transportista.
+KB-006,envios,¿Cuánto tarda el envío estándar?,El envío estándar tarda entre 3 y 5 días hábiles desde el despacho.
+KB-007,devoluciones,¿Cuándo recibo mi reembolso?,"Una vez aprobada la devolución, el reembolso se procesa en 5 días hábiles al método de pago original."
+KB-008,pagos,¿Qué métodos de pago aceptan?,Aceptamos tarjetas de débito y crédito y transferencias bancarias.
+KB-009,pedidos,¿Puedo cancelar mi pedido?,Puedes cancelar el pedido antes de que cambie al estado Despachado desde Mis pedidos.
+KB-010,pedidos,¿Puedo modificar la dirección de entrega?,Solicita el cambio de dirección a soporte antes del despacho del pedido.
+KB-011,productos,¿Qué hago si el producto llegó dañado?,Reporta el daño dentro de 48 horas de la entrega y adjunta una fotografía y el número de pedido.
+KB-012,productos,¿Cómo elijo una talla?,Consulta la guía de tallas en la ficha del producto y compara tus medidas.
+KB-013,acceso,¿Cómo creo una cuenta?,"Selecciona Registrarse, completa tu nombre y correo y confirma la dirección de correo."
+KB-014,acceso,¿Cómo elimino mi cuenta?,Solicita el cierre desde Configuración de privacidad. Soporte confirmará la identidad antes de tramitarlo.
+KB-015,pagos,¿Cómo obtengo mi factura?,Descarga la factura desde Mis pedidos después de confirmarse el pago.
+KB-016,pagos,¿Qué hago si mi tarjeta fue rechazada?,Comprueba los datos de la tarjeta y contacta al banco si el rechazo continúa.
+KB-017,envios,¿Ofrecen retiro en tienda?,Sí. Selecciona Retiro en tienda y espera el correo de confirmación antes de recoger el pedido.
+KB-018,envios,¿Qué ocurre si no estoy en casa al entregar?,La transportista realizará un segundo intento de entrega el siguiente día hábil.
+KB-019,devoluciones,¿En qué condiciones debo devolver el producto?,"El producto debe estar sin uso, con etiquetas y empaque original."
+KB-020,devoluciones,¿Cómo solicito un cambio de talla?,"Abre Mis pedidos, selecciona Solicitar cambio y elige una talla disponible."
+KB-021,pedidos,¿Cómo veo el historial de compras?,Ingresa a Mi cuenta y selecciona Mis pedidos para consultar tus compras anteriores.
+KB-022,productos,¿Cómo sé si un producto volverá a estar disponible?,Activa el aviso de reposición en la página del producto para recibir un correo cuando haya existencias.
+KB-023,soporte,¿Cuál es el horario de atención?,"Atendemos de lunes a viernes de 8 a 17 horas, excepto feriados."
+KB-024,soporte,¿Cómo contacto a un agente humano?,Usa el formulario de contacto de soporte y proporciona el número de pedido si corresponde.
+KB-001,acceso,¿Cómo recupero mi contraseña?,"En la pantalla de acceso, selecciona Olvidé mi contraseña. Recibirás un enlace por correo válido durante 30 minutos."
+KB-002,acceso,¿Cómo cambio mi correo electrónico?,"En Mi cuenta, abre Perfil, actualiza el correo y confirma el cambio mediante el enlace enviado."
+KB-003,devoluciones,¿Cuántos días tengo para devolver un producto?,Puedes solicitar una devolución dentro de los primeros 15 días después de recibir el producto.
+KB-025,soporte,Pregunta sin solución,
+,acceso,Pregunta sin ID,Texto
+KB-027, ,Pregunta sin categoría,Texto
